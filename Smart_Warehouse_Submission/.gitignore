@@ -1,0 +1,7 @@
+/target/
+/.cargo-home/
+/.codex-finalizer/
+/work/
+**/*.rs.bk
+.DS_Store
+
