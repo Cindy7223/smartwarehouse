@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/warehouse-core",
+    "crates/warehouse-protocol",
+    "crates/warehouse-server",
+    "crates/warehouse-viewer",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only"
+authors = ["Smart Warehouse Team"]
+rust-version = "1.98"
+
+[workspace.dependencies]
+eframe = { version = "0.37", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+egui_kittest = { version = "0.37", features = ["eframe", "snapshot", "wgpu"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+navier = "0.2"
+pathfinding = "4.16"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1.47", features = ["io-util", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
